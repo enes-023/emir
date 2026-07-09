@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Html Dersi</title>
+  </head>
+  <body>
+    <!--  Yorum Satırı
+    
+    Proje geliştirme esnasında kendimize veya diğer geliştiricilere not bırakmak, belirli bir alanın başlangıcı da belli etmek içinde kullanabiliriz.
+    -->
+
+    <!-- Html Etiketleri
+    
+    Html de kod yazarken gelişi güzel kod yazmayız. Bunun tasarlanmış geliştirilmiş etiketler bulunmaktadır. Genellikle etiketler açılış ve kapanış etiketleri bulunur.
+    
+    Etiketleri <etiketAdı> </etiketAdı> şeklinde tanımlarız. Açılış etiketi ile kapanış etikenin arasında tek fark kapanış etikenin adının önüne "/" bulunmasıdır.  
+    -->
+
+    <!-- ! Html Başlık etiketi [h1-h6] -->
+    <!-- Heading (başlık) etiketleri 6 adettir. h1,h2,h3,h4,h5 ve h6'dır. Bunlardan h1 en büyük yazımı h6 ise en küçük yazımı elde etmek için kullanılır. -->
+
+    <h1>Merhaba Dünya !!</h1>
+    <h2>Merhaba Dünya !!</h2>
+    <h3>Merhaba Dünya !!</h3>
+    <h4>Merhaba Dünya !!</h4>
+    <h5>Merhaba Dünya !!</h5>
+    <h6>Merhaba Dünya !!</h6>
+
+    <!-- ! Html Paragraf Etiketleri [p]  -->
+    <!-- Html'de paragraflar oluşturmak için kullanılır. -->
+    <!-- Lorem arayüz geliştirme esnasında belirli bir alana gelecek metnin elimizde olmadığı durumlarda, metin gelecek alanı belirlemek ve o alanda stillendirmek için kullandığımız anlamsız kelimeler bütünüdür.  -->
+
+    <p>
+      Now is the perfect time to step into new skills! At our software academy,
+      we offer expert guidance to help you discover your potential, all with the
+      assurance of an internship and job guarantee. Join us on this exciting
+      journey and secure your future starting today!
+    </p>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quos, cumque.
+    </p>
+
+    <!-- ! Html Yönlendirme Etiketi [a] -->
+    <!-- Html'de sayfa içerisinde veya sayfalar arasında yönlendirme yapmak için kullanılır. Bu etiket yönlendirme yapacağı kaynağı açılış etiketi içerisinde " href='' " özelliği olarak bizden ister. href özelliği içerisinde "" içerisine girilen sayfa url'i ne bizleri yönlendirir. Bu yönlendirmeyi yapabilmek ve arayüzde gözükmesini sağlamk için a etiketi içerisine bir değer girilmesi gerekir. -->
+
+    <!-- a etiketinin açılış etiketi içerisinde href kısmında tanımladığımız ve yönlendirmek istediğimiz sayfa url girdiğimizde bizi varsayılan olarak mevcut tarayıcı sekmesinde yönlendirir. Bu durum bizim kendi sayfamızın kaybolmasına neden olabilir. Bunu engellemek ve kullanıcıyı yeni bir tarayıcı sekmesinde yönlendirmek istediğimiz sayfaya göndermek için açılış etiketi içerisine target="_blank" özelliğini kullanmamız gerekir. Bu sayede kendi sayfamız kaybolmadan kullanıcıyı yeni sekmede istenilen sayfa yönlendirmiş oluruz. -->
+
+    <a href="https://udemig.com/" target="_blank">Udemig'e Git</a>
+
+    <!-- br Etiketi -->
+    <!-- Etiketler arasında boşluk bırakmak için kullanılır. -->
+
+    <!-- ! Html Özelleştirilmiş Paragraf Etiketleri -->
+
+    <!-- bold [b] -->
+    <!-- Kalın yazım elde etmek için kullanılır. -->
+    <br />
+    <b>Udemig Akademi</b>
+
+    <!-- italic [i] -->
+    <!-- italik yazım (eğik yazım) elde etmek için kullanılır. -->
+    <br />
+    <i>Udemig Akademi</i>
+
+    <!-- underline [u] -->
+    <!-- Altı çizili yazım elde etmek için kullanılır. -->
+    <br />
+    <u>Udemig Akademi</u>
+    <br />
+
+    <!-- del  -->
+    <!-- üstü çizili yazım elde etmek için kullanılır. -->
+    <del>Udemig Akademi</del>
+
+    <!-- ? sub && sup etiketleri -->
+
+    <!-- sub Etiketi -->
+    <!-- sub etiketi logaritmik veya kimyasal formüllerin yazımında kullanılır. -->
+    <br />
+    <p>H2O</p>
+    <br />
+    H<sub>2</sub>O
+    <br />
+    log<sub>2</sub>5
+    <br />
+
+    <!-- sup -->
+    <!-- üslü sayıların yazımını elde etmek için kullanılır. -->
+    <p>x2 = 6</p>
+    x<sup>2</sup>=6
+
+    <!-- small -->
+    <!-- küçük yazım elde etmek için kullanılır. -->
+    <br />
+    <p>Udemig Akademi</p>
+    <small>Udemig Akademi</small>
+
+    <p>
+      Su, <b>iki hidrojen ve bir oksijen</b> H<sub>2</sub>O
+      <i>atomunun kovalent bağla birleşmesiyle oluşan</i>,
+      <u
+        >yeryüzündeki yaşamın temeli olan kokusuz, renksiz ve tatsız şeffaf bir
+        sıvıdır</u
+      >. <del>Canlıların yaşamını sürdürmesi için</del> gerekli olan su, vücudun
+      yaklaşık <sup>%70'ini</sup> oluşturur,
+      <small>besinlerin taşınmasını ve metabolik faaliyetleri sağlar.</small>
+    </p>
+
+    <!-- ! Image Etiketi [img]  -->
+    <!-- Html projemize herhangi bir sebeple görsel eklemek isteyebiliriz. Bunu yapmak html img etiketi kullanırız.
+     
+     img etiketi src="" ve alt="" attribüte'leri ile gelir. src kısmına projemize dahil etmek istediğimiz görsel url'ini gireriz. alt="" kısmına ise internet yavaşlığı, görselin bozulması gibi nedenlerle görselin yüklenmemesi durumunda kullanıcıya görselin açıklamasını yaptığımız alandır. Ayrıca web standartları gereği alt="" attribüte' u kullanmamız diğer sitelerden daha önde olmamızı sağlar. 
+     -->
+
+    <!-- Projemizde görsel eklemek için 2 yöntem kullanılabilir. -->
+
+    <!-- Url ile img ekleme -->
+
+    <!-- başka bir web sayfasındaki görseli projemize dahil etmek için görselin üzerinde mouseda sağ tık yapıp açılan seçeneklerden görsel adresini kopyala diyoruz. Ardından kod editöründe img etikenin src="" kısmında "" içerisinde kopyaladığımız url i yapıştırıyoruz. Bu sayede görseli cihazımıza indirmeden projeye dahil etmiş oluyoruz. -->
+    <img
+      src="https://www.tesisat.org/wp-content/uploads/2016/02/su.jpg"
+      alt="su-resmi"
+      width="300"
+    />
+
+    <!-- Local'den img ekleme -->
+    <!-- Cihazımızda bulunan bir görseli projemize eklemek için src="" kısmında "" içerisine görselin bulunduğu dosya yolunu belirtiriz. Localden ekleyeceğimiz görsel için "" içerisine ./ ile başlamak dosya yolunu garantiye alır.  -->
+
+    <!-- width özelliği ile görselin genişliğini belirleriz. -->
+
+    <img src="./su.jpg" alt="resim" width="300" />
+
+    <img src="./image/manzara.jpeg" alt="manzara-resmi" width="300" />
+
+    <!-- ! iframe Etiketi [iframe] -->
+    <!-- iframe etiketi html dosyası içerisinde bir pencere ile başka bir web sitesini eklemek için kullanılır. Eklenecek web sitesinin link'i "src" attribüte'nde "" içerisinde yazılır. 
+     
+     width      ==> sayfa genişliği belirler
+     heigth     ==> sayfa yüksekliği belirler
+     -->
+
+    <iframe
+      src="https://udemig.com/"
+      width="500"
+      height="500"
+      frameborder="0"
+    ></iframe>
+
+    <!-- ! Html Liste Yapısı -->
+    <!-- Html düzenleme yapmak için 2 tür listeleme yapabiliriz. Düzenli listeleme ve düzensiz listeme. Listelenecek elemanları li etiketleri içerisinde yazarız. -->
+
+    <!-- 1) Düzenli Listeleme (ordered List) [ol] -->
+    <ol>
+      <li>Html</li>
+      <li>Css</li>
+      <li>Scss</li>
+      <li>Js</li>
+    </ol>
+
+    <!-- 2) Düzensiz listeleme (unordered List) [ul] -->
+    <ul>
+      <li>Html</li>
+      <li>Css</li>
+      <li>Scss</li>
+      <li>Js</li>
+    </ul>
+
+    <!-- span Etiketi -->
+    <!-- Genel maksatlı yazı yazmak için kullanılır. -->
+    <span>Udemig akademi</span>
+
+    <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css Dersi</title>
+
+    <!-- ? 3. Yöntem External Css -->
+    <!-- Bu yöntemde stillendirme yapmak için ".css" uzantılı bir dosya oluşturulur. Oluşturulan bu dosya ile html dosyasını birbirine eşlemek için head etiketi içerisinde "link" etiketi oluşturulur. Oluşturulan link etiketinin href="" kısmına "" içerisine css dosyamızın dosya yolunu yazarız. Bu sayede html ve css kodları aynı sayfada bulunmamız olur. Bu da bizi kod karmaşasından ve kod kalabalığından engeller. Bu sayede yazdığımız kodlar hem daha okunaklı olur hemde düzenleme yapılmak istenilmesi durumunda aradığımız kodu daha kolay bulabiliriz. -->
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- ? 2. Yöntem Internal (Dosya içi) Css -->
+    <!-- Bu yöntemde stillendirmek istenilen elemana head etiketleri içerisinde oluşturduğumuz style attribute içerisinde stillendirme yapabiliriz. oluşturduğumuz style etiketi içerisinde stillendirmek istediğimiz html elemanının etiket ismini yazdıktan sonra {} açarız. Ardından stillendirmeleri {} içerisinde tanımlarız. -->
+    <style>
+      h2 {
+        background-color: aqua;
+        color: green;
+        font-size: 35px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ! Html de oluşturulan elemanların stillendirilmesi "css" ile yapılır. -->
+    <!-- Css ile html elemanlarına stillendirmek için 3 yol bulunur. -->
+
+    <!-- 
+    1) İnline (Satır içi) Stillendirme 
+    2) Internal (head) etiketleri içerisinde Stillendirme 
+    3) external (dosya içi) Stillendirme
+    
+    bu 3 yöntem ile de html elemanlarını stillendirme yapabiliriz. Fakat genel olarak en çok tercih edilen yöntem 3. yöntem olarak external (dosya içi) css olmaktadır. Bu yöntem sayesinde hem kod kalabalığını engelleriz ve yazdığımız kodların okunurluluğu artırırız. Hemde html kodları html dosyası içerisinde, css stillendirmeleri ise css dosyası içerisinde tanımlanmış olur. 
+    -->
+
+    <!-- ? İnline (Satır içi) Css -->
+    <!-- Bu yöntemde still vermek için istenilen elemanın açılış etiketine style attribute tanımlanır. Tanımlanan attribute içerisinde css özellikleri tanımlanır. -->
+    <h1 style="background-color: black; color: red; font-size: 40px">
+      Merhaba Dünya H1
+    </h1>
+
+    <h2>Merhaba Dünya H2</h2>
+
+    <h3>Merhaba Dünya H3</h3>
+
+    <h4>Merhaba Dünya H4</h4>
+  </body>
+</html>

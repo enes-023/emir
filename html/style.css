@@ -1,0 +1,29 @@
+/* Css'de stillendirme özellikleri ingilizce isimlendirmeye sahiptir. Örneğin; arka plan rengi için background-color, yazı rengi için color, yazı boyutu içinse font-size kullanılır. Css'de birden fazla kelimeden oluşan ismi sahip still özelliği varsa arada boşluk bırakılmaz. "-" ile ayrılır. */
+
+h3 {
+  background-color: red;
+  /* Arka Plan rengi */
+
+  color: white;
+  /* Yazı Rengi */
+
+  font-size: 35px;
+  /* Yazı Boyutu */
+
+  width: 450px;
+  /* html elemanın genişliğini belirler. */
+
+  /* width: 50%; */
+  /* sabit bir genişlik belirlemek yerine sayfa genişliğinin belli bir oranını kaplamasını isteyebiliriz. Bu durumda px cinsinde yazmak yerine % cinsinden tanımla yaparız. Yukarıdaki örnekte sayfa genişliğinin yarısını kaplamasını istediğimiz için width: 50% olarak tanımladık. Bu sayede sayfa genişliği değiştikçe bu elemanda her zaman mevcut sayfanın yarısını kaplayacak */
+
+  /* height: 100px; */
+  /*  html elemanın yüksekliğini belirler. */
+}
+
+h4 {
+  background-color: pink;
+  padding: 10px;
+  /* padding        ==> İç boşluk sağlar.
+
+   html elemanın kendi sınırlarından uzaklaştırmak istersek bunu padding ile yaparız.  */
+}
